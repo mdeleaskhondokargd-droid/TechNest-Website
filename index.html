@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TechNext</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+  <div class="logo">TechNext</div>
+
+  <ul class="nav-links">
+
+    <li><a href="#home">Home</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#admin">Admin</a></li>
+
+  </ul>
+
+</nav>
+
+<!-- HERO SLIDER -->
+
+<section class="hero" id="home">
+
+  <div class="slide active">
+
+    <div class="hero-text">
+      <h1>New Generation Electronics</h1>
+      <p>Discover premium gadgets with modern design</p>
+      <button>Shop Now</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+
+  </div>
+
+  <div class="slide">
+
+    <div class="hero-text">
+      <h1>Smart Devices Collection</h1>
+      <p>Best deals on latest smart gadgets</p>
+      <button>Explore</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+  </div>
+
+</section>
+
+<!-- CATEGORY SECTION -->
+
+<<section class="categories">
+
+  <h2>Top Categories</h2>
+
+  <div class="cat-grid">
+
+    <a href="pages/phones.html" class="cat">📱 Phones</a>
+    <a href="pages/laptops.html" class="cat">💻 Laptops</a>
+    <a href="pages/audio.html" class="cat">🎧 Audio</a>
+    <a href="pages/watches.html" class="cat">⌚ Smart Watch</a>
+    <a href="pages/gaming.html" class="cat">🎮 Gaming</a>
+    <a href="pages/camera.html" class="cat">📷 Camera</a>
+
+  </div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+  <h2>Featured Products</h2>
+
+  <div class="product-grid" id="productList">
+
+  </div>
+
+</section>
+
+<!-- ADMIN -->
+
+<section class="admin" id="admin">
+
+  <h2>Admin Panel</h2>
+
+  <input type="text" id="pName" placeholder="Product Name">
+  <input type="number" id="pPrice" placeholder="Price">
+  <input type="text" id="pImage" placeholder="Image URL">
+
+  <button onclick="addProduct()">Add Product</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
